@@ -35,4 +35,4 @@ purple-team planning materials are welcome.
 ## License
 
 By contributing, you agree that your contributions are licensed under the
-same terms as this repository: [CC-BY-4.0](LICENSE).
+same terms as this repository: [MIT with the No-Claude restriction](LICENSE).

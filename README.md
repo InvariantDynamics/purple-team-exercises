@@ -91,5 +91,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution rules and the safety bou
 
 ## License
 
-Documentation in this repository is licensed under [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE). You may share and adapt it with attribution. Contributions are accepted under the same license.
+Documentation in this repository is licensed under MIT with an additional No-Claude use restriction; see [LICENSE](LICENSE). This is a source-available license, not an OSI-approved open-source license. Contributions are accepted under the same terms.
 
