@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editor and tooling noise
+.idea/
+.vscode/
+*.swp
+
+# Local evidence and exports must never be committed
+# (keep raw Advisor exports, inventory dumps and screenshots outside the repo)
