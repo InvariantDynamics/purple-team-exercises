@@ -84,3 +84,12 @@ The participation model is distributed leadership: every person brought into a t
 - Do not publish offensive payloads, credential-harvesting flows, malware, exploit chains, persistence instructions, or evasion procedures.
 - Track every scenario to a business risk, control objective, expected telemetry, and after-action owner.
 - Store live evidence in approved systems only; use sanitized references in Markdown.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution rules and the safety boundary. Community expectations are covered by the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately per [SECURITY.md](SECURITY.md).
+
+## License
+
+Documentation in this repository is licensed under [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE). You may share and adapt it with attribution. Contributions are accepted under the same license.
+
